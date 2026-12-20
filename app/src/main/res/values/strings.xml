@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">CampusConnect</string>
+    <string name="home_welcome">Welcome to CampusConnect</string>
+    <string name="home_about">Our college is a place of learning, growth and opportunity. CampusConnect helps students and visitors find departments, offices and helplines easily.</string>
+    <string name="call_admission">Call Admission Office</string>
+    <string name="visit_website">Visit College Website</string>
+    <string name="notice_board">Notice Board</string>
+    <string name="call_dept">Call Department</string>
+    <string name="dept_web">Department Web Page</string>
+    <string name="contact_title">College Contact</string>
+    <string name="contact_address">Kashmir Road, Rawalpindi</string>
+    <string name="contact_phone">051-1234567</string>
+    <string name="contact_email">info@college.edu.pk</string>
+    <string name="contact_timing">Mon - Fri: 8:00 AM - 3:00 PM</string>
+
+    <string-array name="dept_names">
+        <item>Computer Science</item>
+        <item>English</item>
+        <item>Mathematics</item>
+        <item>Physics</item>
+        <item>Economics</item>
+        <item>Islamic Studies</item>
+    </string-array>
+    <string-array name="dept_hods">
+        <item>Dr. Ayesha Khan</item>
+        <item>Prof. Sara Ali</item>
+        <item>Dr. Bilal Ahmed</item>
+        <item>Dr. Usman Tariq</item>
+        <item>Prof. Maria Noor</item>
+        <item>Prof. Hafiz Imran</item>
+    </string-array>
+    <string-array name="dept_rooms">
+        <item>Block A, Room 101</item>
+        <item>Block B, Room 201</item>
+        <item>Block A, Room 102</item>
+        <item>Block C, Room 301</item>
+        <item>Block B, Room 202</item>
+        <item>Block C, Room 302</item>
+    </string-array>
+    <string-array name="dept_phones">
+        <item>0511110001</item>
+        <item>0511110002</item>
+        <item>0511110003</item>
+        <item>0511110004</item>
+        <item>0511110005</item>
+        <item>0511110006</item>
+    </string-array>
+    <string-array name="dept_programs">
+        <item>BS CS, BS IT</item>
+        <item>BS English, MA English</item>
+        <item>BS Maths, MS Maths</item>
+        <item>BS Physics, MS Physics</item>
+        <item>BS Economics, MPhil Economics</item>
+        <item>BS Islamic Studies, MA Islamic Studies</item>
+    </string-array>
+    <string-array name="dept_descs">
+        <item>Learn programming, software and modern computing skills.</item>
+        <item>Learn language, literature and communication skills.</item>
+        <item>Learn maths, logic and problem solving.</item>
+        <item>Learn physics, experiments and scientific research.</item>
+        <item>Learn economics, finance and business ideas.</item>
+        <item>Learn Islamic history, Quran and Islamic values.</item>
+    </string-array>
+</resources>

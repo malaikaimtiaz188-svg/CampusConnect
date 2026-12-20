@@ -1,0 +1,19 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+        <ImageView android:id="@+id/imgDept" android:layout_width="match_parent" android:layout_height="180dp"
+            android:src="@android:drawable/ic_menu_myplaces"/>
+        <TextView android:id="@+id/tvDeptName" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textSize="22sp" android:textStyle="bold" android:layout_marginTop="12dp"/>
+        <TextView android:id="@+id/tvHod" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/tvRoom" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/tvPhone" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/tvPrograms" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/tvDesc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp"/>
+        <Button android:id="@+id/btnCallDept" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/call_dept" android:layout_marginTop="16dp"/>
+        <Button android:id="@+id/btnDeptWeb" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/dept_web"/>
+    </LinearLayout>
+</ScrollView>
